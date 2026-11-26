@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Our Cars | DRIVEHUB</title>
+
+
+</head>
+
+<style>
+    /* CAR COLLECTION PAGE */
+
+.cars-section {
+    padding: 70px 8%;
+    background: #f5f6f8;
+    min-height: 600px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading span {
+    color: #c18b27;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h1 {
+    color: #101820;
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #777;
+    font-size: 16px;
+}
+
+/* CAR GRID */
+
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.car-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.car-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.car-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.car-info {
+    padding: 25px;
+}
+
+.car-info h2 {
+    color: #101820;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.car-info p {
+    color: #777;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.car-info h3 {
+    color: #c18b27;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.car-btn {
+    display: inline-block;
+    background: #101820;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.car-btn:hover {
+    background: #d6a84b;
+    color: #101820;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .car-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .car-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h1 {
+        font-size: 30px;
+    }
+
+    .cars-section {
+        padding: 45px 5%;
+    }
+}
+</style>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">DRIVE<span>HUB.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/our services.html">Our Services</a></li>
+                <li><a href="/about.html">About</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+
+      <section class="cars-section">
+
+    <div class="section-heading">
+        <span>EXPLORE OUR COLLECTION</span>
+        <h1>Find Your Dream Car</h1>
+        <p>Discover premium vehicles for every journey.</p>
+    </div>
+
+    <div class="car-container">
+
+        <!-- CAR 1 -->
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7" alt="Mercedes Benz">
+            <div class="car-info">
+                <h2>Mercedes-Benz</h2>
+                <p>Luxury, comfort and outstanding performance.</p>
+                <h3>₦45,000,000</h3>
+                <a href="/contact.html" class="car-btn">Enquire Now</a>
+            </div>
+        </div>
+
+        <!-- CAR 2 -->
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="Porsche 911">
+            <div class="car-info">
+                <h2>Porsche 911</h2>
+                <p>Experience exceptional speed and style.</p>
+                <h3>₦80,000,000</h3>
+                <a href="/contact.html" class="car-btn">Enquire Now</a>
+            </div>
+        </div>
+
+        <!-- CAR 3 -->
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d" alt="Chevrolet Camaro">
+            <div class="car-info">
+                <h2>Chevrolet Camaro</h2>
+                <p>Powerful performance with bold design.</p>
+                <h3>₦55,000,000</h3>
+                <a href="/contact.html" class="car-btn">Enquire Now</a>
+            </div>
+        </div>
+
+        <!-- CAR 4 -->
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8" alt="Mercedes AMG">
+            <div class="car-info">
+                <h2>Mercedes AMG</h2>
+                <p>Experience premium German engineering.</p>
+                <h3>₦95,000,000</h3>
+                <a href="/contact.html" class="car-btn">Enquire Now</a>
+            </div>
+        </div>
+
+        <!-- CAR 5 -->
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2" alt="Toyota">
+            <div class="car-info">
+                <h2>Toyota Camry</h2>
+                <p>Reliable performance and everyday comfort.</p>
+                <h3>₦28,000,000</h3>
+                <a href="/contact.html" class="car-btn">Enquire Now</a>
+            </div>
+        </div>
+
+        <!-- CAR 6 -->
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6" alt="BMW">
+            <div class="car-info">
+                <h2>BMW 5 Series</h2>
+                <p>Luxury meets innovation and performance.</p>
+                <h3>₦65,000,000</h3>
+                <a href="/contact.html" class="car-btn">Enquire Now</a>
+            </div>
+        </div>
+
+        <!-- CAR 7 -->
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c" alt="Sports car">
+            <div class="car-info">
+                <h2>Lamborghini</h2>
+                <p>Bold styling and extraordinary performance.</p>
+                <h3>₦180,000,000</h3>
+                <a href="/contact.html" class="car-btn">Enquire Now</a>
+            </div>
+        </div>
+
+        <!-- CAR 8 -->
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b" alt="Range Rover">
+            <div class="car-info">
+                <h2>Range Rover</h2>
+                <p>Premium SUV comfort for every adventure.</p>
+                <h3>₦110,000,000</h3>
+                <a href="/contact.html" class="car-btn">Enquire Now</a>
+            </div>
+        </div>
+
+        <!-- CAR 9 -->
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e" alt="BMW sports car">
+            <div class="car-info">
+                <h2>BMW M4</h2>
+                <p>Sporty performance with modern luxury.</p>
+                <h3>₦85,000,000</h3>
+                <a href="/contact.html" class="car-btn">Enquire Now</a>
+            </div>
+        </div>
+
+        <!-- CAR 10 -->
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1614200187524-dc4b892acf16" alt="Audi">
+            <div class="car-info">
+                <h2>Audi R8</h2>
+                <p>Designed for drivers who love performance.</p>
+                <h3>₦150,000,000</h3>
+                <a href="/contact.html" class="car-btn">Enquire Now</a>
+            </div>
+        </div>
+
+        <!-- CAR 11 -->
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1542362567-b07e54358753" alt="Ford Mustang">
+            <div class="car-info">
+                <h2>Ford Mustang</h2>
+                <p>Iconic muscle car styling and power.</p>
+                <h3>₦70,000,000</h3>
+                <a href="/contact.html" class="car-btn">Enquire Now</a>
+            </div>
+        </div>
+
+        <!-- CAR 12 -->
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf" alt="Luxury vehicle">
+            <div class="car-info">
+                <h2>Luxury SUV</h2>
+                <p>Spacious design and premium comfort.</p>
+                <h3>₦90,000,000</h3>
+                <a href="/contact.html" class="car-btn">Enquire Now</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+     
+    <!-- Footer -->
+    <footer>
+        <h2>DRIVE<span>HUB.</span></h2>
+        <p>Your journey to premium automobiles starts here.</p>
+        <p>&copy; 2026 DRIVEHUB. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

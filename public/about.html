@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | DRIVEHUB</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<style>
+
+    /* NAVIGATION */
+nav {
+    background: #101820;
+    padding: 22px 3%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #d6a84b;
+    font-size: 25px;
+    font-weight: bold;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #d6a84b;
+}
+
+
+    /* ABOUT HERO */
+
+.about-hero {
+    background: linear-gradient(rgba(16,24,32,0.85), rgba(16,24,32,0.85)),
+    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70")
+    center/cover no-repeat;
+
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+}
+
+.about-hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.about-hero p {
+    color: #d6a84b;
+    font-size: 18px;
+}
+
+/* ABOUT SECTION */
+
+.about-section {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    padding: 90px 8%;
+    background: white;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content span {
+    color: #c18b27;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.about-content h2 {
+    color: #101820;
+    font-size: 35px;
+    margin: 18px 0;
+}
+
+.about-content p {
+    color: #666;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.about-btn {
+    display: inline-block;
+    background: #d6a84b;
+    color: #101820;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* MISSION AND VISION */
+
+.mission-section {
+    background: #f5f6f8;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 80px 8%;
+}
+
+.mission-card {
+    background: white;
+    padding: 45px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.about-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.mission-card h2 {
+    color: #101820;
+    margin-bottom: 18px;
+}
+
+.mission-card p {
+    color: #777;
+    line-height: 1.8;
+}
+
+/* WHY CHOOSE US */
+
+.why-section {
+    padding: 80px 8%;
+    background: white;
+}
+
+.why-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.why-card {
+    padding: 35px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.why-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.why-card h2 {
+    color: #d6a84b;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.why-card h3 {
+    color: #101820;
+    margin-bottom: 12px;
+}
+
+.why-card p {
+    color: #777;
+    line-height: 1.8;
+}
+
+/* ABOUT PAGE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+    .about-section {
+        flex-direction: column;
+        padding: 50px 6%;
+    }
+
+    .about-hero h1 {
+        font-size: 32px;
+    }
+
+    .mission-section,
+    .why-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+}
+
+footer {
+    background: #101820;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+</style>
+
+<body>
+
+    <!-- NAVIGATION -->
+   <header>
+        <nav class="navbar">
+            <h2 class="logo">DRIVE<span>HUB.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/our services.html">Our Services</a></li>
+                <li><a href="/about.html">About</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- PAGE HEADER -->
+    <section class="about-hero">
+        <h1>ABOUT DRIVEHUB</h1>
+        <p>Driving Excellence. Delivering Quality.</p>
+    </section>
+
+    <!-- WHO WE ARE -->
+    <section class="about-section">
+
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7"
+                 alt="Luxury automobile">
+        </div>
+
+        <div class="about-content">
+            <span>WHO WE ARE</span>
+            <h2>Your Trusted Automobile Partner</h2>
+
+            <p>
+                DRIVEHUB is an automobile dealership dedicated to helping
+                customers discover quality vehicles that match their needs
+                and lifestyle.
+            </p>
+
+            <p>
+                We believe buying a car should be a smooth, enjoyable and
+                rewarding experience. Our goal is to provide excellent
+                customer service and a selection of premium automobiles.
+            </p>
+
+            <a href="/our services.html" class="about-btn">Explore Our Cars</a>
+        </div>
+
+    </section>
+
+    <!-- MISSION AND VISION -->
+    <section class="mission-section">
+
+        <div class="mission-card">
+            <div class="about-icon">🎯</div>
+            <h2>Our Mission</h2>
+            <p>
+                To make quality automobiles accessible while delivering
+                outstanding customer service, reliability and value.
+            </p>
+        </div>
+
+        <div class="mission-card">
+            <div class="about-icon">🚀</div>
+            <h2>Our Vision</h2>
+            <p>
+                To become a trusted name in the automobile industry through
+                quality vehicles, innovation and customer satisfaction.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-section">
+
+        <div class="section-heading">
+            <span>WHY DRIVEHUB?</span>
+            <h1>Why Choose Us</h1>
+            <p>We put your driving experience first.</p>
+        </div>
+
+        <div class="why-container">
+
+            <div class="why-card">
+                <h2>01</h2>
+                <h3>Quality Vehicles</h3>
+                <p>Explore a selection of carefully presented automobiles.</p>
+            </div>
+
+            <div class="why-card">
+                <h2>02</h2>
+                <h3>Customer Support</h3>
+                <p>We are committed to helping customers make informed choices.</p>
+            </div>
+
+            <div class="why-card">
+                <h2>03</h2>
+                <h3>Trusted Service</h3>
+                <p>We aim to make your vehicle shopping experience smooth.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>DRIVEHUB.</h2>
+        <p>Your journey to premium automobiles starts here.</p>
+        <p>&copy; 2026 DRIVEHUB. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
